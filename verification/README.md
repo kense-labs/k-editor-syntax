@@ -1,10 +1,10 @@
 # 有限域契约验证
 
-- 实现提交 `3b56d39ab07e921d953aaf51b03616190458d4b5`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `e7ab40f44aa70b486f20bdd1c93daa006e7a0000`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为源码增量词法语法高亮器，识别指定区间内的标识符、数字字面量、字符串与注释令牌并拒绝越界切片。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 13 个，为假的有 11 个。
 - 输入边界为源码片段与起止字节范围组合共 36 组词法高亮验证。
-- 契约文件 SHA-256 为 `8f7a3da9a5240b4ce7cd19a8fc784ea471b2d14c25ef1a66d7a6dca8d9cfd130`。
+- 契约文件 SHA-256 为 `ebacd56c5ef58735765b0492a1a5afbffeda4810bde6da78f64b15537f08f5b6`。
 
 ## 结果
 
@@ -21,7 +21,7 @@ TLC 穷举前 N−1 和全部 N 个观察值。每个编号由 K 测试程序的
 
 ## 反例
 
-在临时副本把 `        } else if core::is_digit(b) {` 改为 `        } else if false {` 后，第 8 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
+在临时副本把 `        } else if editor_syntax_core::is_digit(b) {` 改为 `        } else if false {` 后，第 8 号观察值出现反例。预期 1，实际 1，后置条件 0。模型中反转 Observed 判断也触发 ContractHolds 违规。原始源码未被更改。
 
 ## 复核
 

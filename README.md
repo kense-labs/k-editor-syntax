@@ -1,6 +1,6 @@
 # k-editor-syntax
 
-K1265 · 语法高亮 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1265 · 语法高亮 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码增量词法语法高亮器，识别指定区间内的标识符、数字字面量、字符串与注释令牌并拒绝越界切片。
 
@@ -11,7 +11,7 @@ K1265 · 语法高亮 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import editor_syntax;`：
 
 ```sh
-k add kense-labs/k-editor-syntax --version "^0.1.0"
+k add kense-labs/k-editor-syntax --version "^0.1.1"
 k lock
 k audit
 ```
