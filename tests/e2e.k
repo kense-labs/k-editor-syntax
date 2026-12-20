@@ -11,5 +11,8 @@ fn main() {
 
     let empty = editor_syntax::highlight_range("123", 1, 1);
     assert(empty.ok && empty.digit_bytes == 0);
+    assert(editor_syntax::syntax_diagnostic(0) == "ok");
+    assert(editor_syntax::syntax_diagnostic(1) == "invalid_highlight_range");
+    assert(editor_syntax::syntax_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
