@@ -2,7 +2,7 @@
   "scope": "源码增量词法语法高亮器，识别指定区间内的标识符、数字字面量、字符串与注释令牌并拒绝越界切片。",
   "domain": "源码片段与起止字节范围组合共 36 组词法高亮验证。",
   "mutant": [
-    "        } else if core::is_digit(b) {",
+    "        } else if editor_syntax_core::is_digit(b) {",
     "        } else if false {"
   ]
 }

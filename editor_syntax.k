@@ -1,7 +1,7 @@
 namespace editor_syntax;
 
 import std;
-import .internal.core;
+import .internal.editor_syntax_core;
 
 struct HighlightStats {
     ok:            bool = false,
@@ -33,9 +33,9 @@ fn highlight_range(src: const u8[:], start: i64, end: i64) -> HighlightStats {
         if in_comment {
             cm_b += 1;
             if b == 10 { in_comment = false; }
-        } else if core::is_digit(b) {
+        } else if editor_syntax_core::is_digit(b) {
             dg_b += 1;
-        } else if core::is_alpha(b) {
+        } else if editor_syntax_core::is_alpha(b) {
             id_b += 1;
         }
     }
