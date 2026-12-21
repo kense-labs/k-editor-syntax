@@ -11,13 +11,13 @@ struct HighlightStats {
     comment_bytes: i64  = 0,
 }
 
-fn syntax_diagnostic(rc: i64) -> const u8[:] {
+inline fn syntax_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_highlight_range"; }
     return "unknown_error";
 }
 
-fn highlight_range(src: const u8[:], start: i64, end: i64) -> HighlightStats {
+inline fn highlight_range(src: const u8[:], start: i64, end: i64) -> HighlightStats {
     if start < 0 || end < start || end > src.len {
         return HighlightStats { ok: false, rc: 1, .. };
     }
